@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Get a Quote • Velocio Logistics</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    body {
+      font-family: "Open Sans", sans-serif;
+      margin: 0;
+      background: #f5f7fa;
+      color: #222;
+    }
+
+    /* HERO */
+    .hero {
+      background: url('img/airplaneimg.jpg') center/cover no-repeat;
+      padding: 120px 20px;
+      text-align: center;
+      color: #fff;
+      position: relative;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(50, 51, 51, 0.359);
+    }
+
+    .hero-content {
+      position: relative;
+      max-width: 700px;
+      margin: auto;
+    }
+
+    .hero-content h1 {
+      font-size: 3rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .hero-content p {
+      font-size: 1.2rem;
+      font-weight: 300;
+    }
+
+    /* TEXT QUOTE SECTION */
+    .quote-text {
+      max-width: 900px;
+      margin: 50px auto;
+      padding: 20px;
+      line-height: 1.7;
+      font-size: 1.1rem;
+      color: #333;
+    }
+
+    .quote-text h2 {
+      color: #FFA500;
+      margin-bottom: 10px;
+      font-size: 2rem;
+    }
+
+    /* PRICING TABLE */
+    .pricing-table {
+      max-width: 1000px;
+      margin: 60px auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      padding: 20px;
+    }
+
+    .pricing-card {
+      background: #fff;
+      border-radius: 12px;
+      padding: 25px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      text-align: center;
+      border-top: 5px solid#FFA500;
+    }
+
+    .pricing-card h3 {
+      margin-top: 0;
+      font-size: 1.5rem;
+      color: #FFA500;
+    }
+
+    .price {
+      font-size: 2rem;
+      margin: 15px 0;
+      font-weight: 700;
+      color: #222;
+    }
+
+    .pricing-card ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      line-height: 1.7;
+    }
+
+    /* FAQ */
+    .faq-section {
+      max-width: 900px;
+      margin: 60px auto;
+      padding: 20px;
+    }
+
+    .faq-section h2 {
+      color: #FFA500;
+      margin-bottom: 20px;
+      font-size: 2rem;
+    }
+
+    details {
+      background: #fff;
+      padding: 15px 20px;
+      margin-bottom: 12px;
+      border-radius: 8px;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+      cursor: pointer;
+    }
+
+    details summary {
+      font-weight: 600;
+      color: #FFA500;
+      font-size: 1.1rem;
+      outline: none;
+    }
+
+    details p {
+      margin-top: 10px;
+      line-height: 1.6;
+      color: #555;
+    }
+
+    @media(max-width: 600px) {
+      .hero-content h1 {
+        font-size: 2.2rem;
+      }
+    }
+
+
+    .back-btn {
+      display: inline-block;
+      padding: 12px 25px;
+      background: #FFA500;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    .back-btn:hover {
+      background: #e8b65a;
+    }
+  </style>
+
+</head>
+<body>
+
+
+
+ 
+
+ <header class="navbar">
+  <div class="container">
+    <div class="logo">
+      <img src="img/image - 2025-11-06T200821.768.png" alt="Prime Xpress Delivery Logo" />
+      <span>VELOCIO <strong>LOGISTICS</strong></span>
+    </div>
+
+    <nav class="nav-links" id="navLinks">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="solution.html">Our Solutions</a></li>
+
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="tracking.html">Tracking</a></li>
+      </ul>
+    </nav>
+
+    <div class="menu-toggle" id="menuToggle">
+      <div class="bar"></div>
+      <div class="bar"></div>
+      <div class="bar"></div>
+    </div>
+  </div>
+</header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Get an Instant Shipping Quote</h1>
+      <p>Fast, reliable and affordable pricing for all logistics solutions.</p>
+    </div>
+  </section>
+
+  <!-- QUOTE TEXT -->
+  <section class="quote-text">
+    <h2>How Our Pricing Works</h2>
+    <p>
+      At Velocio Logistics, we provide transparent and competitive pricing tailored to your shipment.
+      Whether you are sending small packages, bulk cargo, or international freight, our quote system ensures
+      you get the best price based on distance, weight, shipment type, and delivery speed.
+    </p>
+    <p>
+      For a customized shipping quotation, simply contact our support team or talk to an agent via our live chat.
+      Our customer service team is available 24/7 to assist you.
+    </p>
+  </section>
+
+  <!-- PRICING TABLE -->
+  <section class="pricing-table">
+    <div class="pricing-card">
+      <h3>Standard Delivery</h3>
+      <div class="price">$1000</div>
+      <ul>
+        <li>3–5 Business Days</li>
+        <li>Up to 20kg</li>
+        <li>Tracking Included</li>
+        <li>Email Support</li>
+      </ul>
+    </div>
+
+    <div class="pricing-card">
+      <h3>Express Delivery</h3>
+      <div class="price">$2000</div>
+      <ul>
+        <li>1–2 Business Days</li>
+        <li>Up to 40kg</li>
+        <li>Real-Time Tracking</li>
+        <li>Priority Handling</li>
+      </ul>
+    </div>
+
+    <div class="pricing-card">
+      <h3>International Freight</h3>
+      <div class="price">Custom</div>
+      <ul>
+        <li>Air • Sea • Land Options</li>
+        <li>Bulk Shipment</li>
+        <li>Customs Handling</li>
+        <li>Dedicated Support</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq-section">
+    <h2>Frequently Asked Questions</h2>
+
+    <details>
+      <summary>How do I request a shipping quote?</summary>
+      <p>You can request a quote directly via email, live chat, or through our contact page.</p>
+    </details>
+
+    <details>
+      <summary>What affects the price of my shipment?</summary>
+      <p>Weight, distance, delivery speed, and shipment type determine the final cost.</p>
+    </details>
+
+    <details>
+      <summary>Do you offer international delivery?</summary>
+      <p>Yes, we ship worldwide with both air and sea freight options.</p>
+    </details>
+
+    <details>
+      <summary>Can I track my shipment?</summary>
+      <p>Yes! All shipments include live tracking via your tracking number.</p>
+    </details>
+
+  </section>
+
+  <a href="index.html" class="back-btn">← Go Back Home</a>
+
+
+  <footer class="footer">
+  <div class="footer-container">
+    
+    <!-- Column 1 -->
+    <div class="footer-col">
+      <div class="footer-logo">
+        <img src="img/image - 2025-11-06T200821.768.png" alt="Prime Xpress Delivery Logo">
+        <h2><span>V</span>ELO<span>C</span>IO <br> LOGISTICS</h2>
+      </div>
+      <p>
+        Velocio logistics is a Worldwide Global delivering logistics company. 
+        We have offices in more than 15 countries and an international network 
+        of partners and agents.
+      </p>
+    </div>
+
+    <!-- Column 2 -->
+    <div class="footer-col">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+        <li><a href="faq.html">FAQs</a></li>
+      </ul>
+    </div>
+
+    <!-- Column 3 -->
+    <div class="footer-col">
+      <h3>Our Solutions</h3>
+      <ul>
+        <li><a href="solution.html">Air Freight Forwarding</a></li>
+        <li><a href="solution.html">Road Freight Forwarding</a></li>
+        <li><a href="solution.html">Ocean Freight Forwarding</a></li>
+        <li><a href="solution.html">Warehousing & Storage</a></li>
+      </ul>
+    </div>
+
+    <!-- Column 4 -->
+    <div class="footer-col">
+      <h3>Contact Us</h3>
+      <p><i class="email-icon">✉️</i> contact.velociologistics@gmail.com</p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    © All rights reserved
+  </div>
+</footer>
+
+
+<!--   
+<div class="chat-support" id="chatSupport">
+  <div class="chat-header">
+    <span>💬 Chat Support</span>
+    <button id="closeChat">&times;</button>
+  </div>
+
+  <div class="chat-body" id="chatBody">
+    <div class="bot-message">Hello! 👋<br>How can we help you today?</div>
+  </div>
+
+  <div class="chat-input-area">
+    <input type="text" id="chatInput" placeholder="Type your message..." />
+    <button id="sendBtn">Send</button>
+  </div>
+</div>
+
+<button class="chat-btn" id="chatBtn">💬</button> -->
+
+
+
+ <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+  <!-- Firebase Scripts -->
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js"></script>
+
+
+<script src="main.js"></script>
+
+
+
+</body>
+</html>
